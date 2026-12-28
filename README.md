@@ -4,7 +4,9 @@ A small Mac tool for the unbranded "K4" USB laser engraver, used here to engrave
 anodised metal cards. It replaces the supplied app: draw a card as an SVG, convert it, engrave it.
 No dependencies beyond the Python 3 that comes with Apple's Command Line Tools.
 
-![Example luggage tag](docs/luggage-tag.png)
+<img src="docs/k4-engraver.jpg" width="420" alt="The K4 laser engraver with a finished black metal luggage tag held in front of it">
+
+The K4 with a finished luggage tag, shown with example details.
 
 ## Safety
 
@@ -31,6 +33,8 @@ python3 convert.py my-cards/luggage-tag.svg
 
 This writes a filled version, a vector version and a PNG of each. **Check the PNGs**: they are drawn
 from the exact data the laser will follow.
+
+![Example luggage tag artwork, as the laser will engrave it](docs/luggage-tag.png)
 
 ```bash
 python3 k4.py frame                               # trace the area to centre the card

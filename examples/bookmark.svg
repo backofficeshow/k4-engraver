@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="54mm" height="85.6mm" viewBox="0 0 54 85.6">
+<text x="25.70" y="25.5" text-anchor="middle" font-family="Arial" font-size="12.4" font-weight="700" letter-spacing="0.6" fill="#000">NAME</text>
+<g transform="translate(7 20) scale(2)" fill="none" stroke="#000" stroke-width=".4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M5.5 5H14.5C18 5 19.2 9 19.5 13C19.7 16 16.8 16.6 15.2 14.4L13.8 12.5H6.2L4.8 14.4C3.2 16.6 .3 16 .5 13C.8 9 2 5 5.5 5Z"/>
+<path d="M4 8.8H7.6M5.8 7V10.6"/>
+<circle cx="13.2" cy="9.8" r=".8"/>
+<circle cx="15.2" cy="7.8" r=".8"/>
+</g>
+<rect x="25" y="35.5" width="1.4" height="5" rx=".3" fill="#000"/>
+<rect x="27.6" y="35.5" width="1.4" height="5" rx=".3" fill="#000"/>
+<text x="26.17" y="62.5" text-anchor="middle" font-family="Arial" font-size="5.6" font-weight="700" letter-spacing="0" fill="#000">GAME PAUSED</text>
+<text x="25.87" y="68.8" text-anchor="middle" font-family="Arial" font-size="4.5" font-weight="400" letter-spacing="0" fill="#000">Reading in progress</text>
+<text x="26.02" y="78" text-anchor="middle" font-family="Arial" font-size="4.6" font-weight="400" letter-spacing="0" fill="#000">Happy reading</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="85.6mm" height="54mm" viewBox="0 0 85.6 54">
+<text x="16.5" y="11.2" font-family="Arial" font-size="6" font-weight="700" fill="#000">Your Name Here</text>
+<rect x="16.5" y="14.2" width="63" height="0.25" fill="#000"/>
+<text x="16.5" y="20" font-family="Arial" font-size="4" font-weight="400" fill="#000">1 Example Street</text>
+<text x="16.5" y="25" font-family="Arial" font-size="4" font-weight="400" fill="#000">Example Town</text>
+<text x="16.5" y="30" font-family="Arial" font-size="4" font-weight="400" fill="#000">Exampleshire EX1 1EX</text>
+<text x="16.5" y="35" font-family="Arial" font-size="4" font-weight="400" fill="#000">United Kingdom</text>
+<text x="16.5" y="42.3" font-family="Arial" font-size="4.4" font-weight="700" fill="#000">+44 7700 900123</text>
+<text x="16.5" y="47.8" font-family="Arial" font-size="4.4" font-weight="700" fill="#000">you@example.com</text>
+</svg>

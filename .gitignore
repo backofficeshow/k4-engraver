@@ -1,0 +1,9 @@
+# Your own designs hold personal details: keep them in my-cards/, which is never committed
+my-cards/
+*.fill
+*.vector
+*-fill.png
+*-vector.png
+!docs/*.png
+__pycache__/
+.DS_Store

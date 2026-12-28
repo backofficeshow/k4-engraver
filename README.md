@@ -53,6 +53,7 @@ one program can use the engraver at a time.
 |---|---|---|
 | Black anodised | Power 100, depth 20: excellent | Power 100, depth 20: clear lines |
 | Pink anodised | Power 100, depth 20: finished | Not tried |
+| Green anodised | Not tried | Power 100, depth 20: marks, but low contrast |
 | Blue anodised | Not tried | Power 100, depth 20: no visible mark |
 | Ordinary card | Power 50, depth 10: dark | Power 50, depth 10: clear |
 
